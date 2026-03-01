@@ -1,0 +1,24 @@
+# Environment
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+venv/
+env/
+
+# Data files
+*.parquet
+*.mp3
+*.wav
+
+# Git
+.git
+
+# IDE
+.vscode/
+.idea/
+
+# CI/CD
+.github/

@@ -1,0 +1,38 @@
+# Secrets - NEVER commit these
+.env
+*.env
+!.env.example
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyc
+.Python
+venv/
+env/
+build/
+dist/
+*.egg-info/
+
+# Data files
+*.parquet
+*.mp3
+*.wav
+
+# IDE (all platforms)
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# OS (all platforms)
+.DS_Store
+Thumbs.db
+*.bak
+
+# Logs
+*.log
+
+# Temp files
+tmp/
+temp/
